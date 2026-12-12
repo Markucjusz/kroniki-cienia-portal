@@ -2,7 +2,7 @@
 
 Oficjalna strona informacyjna turowej gry przeglądarkowej **Kroniki Cienia**.
 
-- **Wersja gry:** 5.1 — etap 1: stabilność zapisów i odzyskiwanie po porażce.
+- **Wersja gry:** 5.1.1 — etap 1.1: stabilizacja zapisów, postępu i portalu.
 - **Zagraj:** https://markucjusz.github.io/kroniki-cienia/
 - **Portal:** https://markucjusz.github.io/kroniki-cienia-portal/
 - **Repozytorium gry:** https://github.com/markucjusz/kroniki-cienia

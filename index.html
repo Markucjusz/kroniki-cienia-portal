@@ -226,6 +226,19 @@
     </footer>
 
     <script>
+
+        // Dopasuj ramkę do pełnej wysokości dokumentu gry (ta sama domena GitHub Pages).
+        window.addEventListener('message', (event) => {
+            const frame = document.getElementById('game-frame');
+            if (!frame || event.origin !== 'https://markucjusz.github.io' || event.source !== frame.contentWindow) return;
+            const data = event.data;
+            if (!data || data.type !== 'kroniki-cienia:content-height') return;
+            const height = Number(data.height);
+            if (!Number.isFinite(height) || height < 400 || height > 40000) return;
+            frame.style.height = Math.ceil(height + 24) + 'px';
+            frame.parentElement.style.height = Math.ceil(height + 24) + 'px';
+        });
+
         document.getElementById('reload-game').addEventListener('click', () => {
             const frame = document.getElementById('game-frame');
             if (frame) frame.src = frame.src;

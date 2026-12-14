@@ -185,9 +185,9 @@ body {
     position: relative;
     width: 100%;
     /* Większy obszar gry ogranicza wewnętrzne przewijanie ramki. */
-    height: 84vh;
-    min-height: 760px;
-    max-height: 1120px;
+    height: 1100px;
+    min-height: 980px;
+    max-height: 1400px;
     background-color: var(--bg-card);
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -410,9 +410,9 @@ body {
     }
 
     .iframe-wrapper {
-        height: 84svh;
-        min-height: 680px;
-        max-height: 980px;
+        height: 980px;
+        min-height: 860px;
+        max-height: 1200px;
     }
 
     .feedback-bar {

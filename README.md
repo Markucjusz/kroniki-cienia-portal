@@ -34,3 +34,7 @@ Jeśli po aktualizacji masz stary zapis, gra spróbuje uzupełnić brakujące po
 2. **Mechanika:** głębszy system walki, rozwój umiejętności i różnorodniejszy ekwipunek.
 3. **Kampania:** rozgałęziona kampania, reputacja, nowe misje i zakończenia.
 4. **Powtarzalność:** Nowa Gra+, wyzwania oraz dodatkowe warianty trudności.
+
+## Portfolio autora
+
+Więcej aplikacji i projektów: [Project Lab — portfolio projektów](https://markucjusz.github.io/Project-Hub/).
